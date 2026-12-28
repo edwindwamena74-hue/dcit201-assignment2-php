@@ -6,7 +6,7 @@
 - **Name:** [Edwin Kwabena Dwamena]
 - **Student ID:** [22454783]
 - **Course:** DCIT 201 – Programming I
-- **Repository:** [https://github.com/edwindwamena74-hue/dcit201-assignment-java--22454783-.git]
+- **Repository:** [https://github.com/edwindwamena74-hue/dcit201-assignment2-php.git]
 
 ## Project Overview
 
@@ -47,7 +47,7 @@ AI assistance was used during the development of this assignment, including gene
 First, clone the repository:
 
 ```bash
-git clone [https://github.com/edwindwamena74-hue/dcit201-assignment-java--22454783-.git]
+git clone [https://github.com/edwindwamena74-hue/dcit201-assignment2-php.git]
 ```
 
 Navigate into the project folder:
